@@ -10,6 +10,7 @@ import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.StateListDrawable;
 import android.graphics.pdf.PdfDocument;
 import android.hardware.*;
+import android.hardware.Camera;
 import android.hardware.camera2.*;
 import android.hardware.biometrics.BiometricManager;
 import android.location.*;
