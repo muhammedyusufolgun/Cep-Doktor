@@ -1,3 +1,1 @@
-# Cep Doktor
-
-Android cihaz donanım kontrolü ve yerel test raporları.
+# Cep Doktor\n\nAndroid cihaz donanım ön kontrol uygulaması. Test puanı yalnızca başarılı ve sorun olarak sonuçlanan kontrollerden hesaplanır. Belirsiz ve bekleyen kontroller hariçtir. Veriler cihazda saklanır.\n\nDerleme: GitHub Actions > Cep-Doktor APK. Debug APK ve SHA256 çıktısı artifact olarak yüklenir.\n
