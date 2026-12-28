@@ -24,6 +24,7 @@ import java.io.*;
 import java.text.SimpleDateFormat;
 import java.util.*;
 
+@android.annotation.SuppressLint("MissingPermission")
 public class MainActivity extends Activity {
     static final int BLACK=0xff101010, WHITE=0xffffffff, BLUE=0xff169de9, PRESS=0xffbcefff, RED=0xffdc2029, GREEN=0xff16834b;
     static final int PENDING=0, PASS=1, FAIL=2, UNKNOWN=3;
